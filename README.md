@@ -42,10 +42,6 @@ push-agent 调 LLM (拼上下文: 人设 + 记忆库 + 对话历史 + 最近活�
 - **PM2**（后台跑 push-agent daemon）
 - **一个 OpenAI 兼容的 LLM**（推荐 DeepSeek deepseek-chat，便宜稳）
 
-### 关键认知
-- **不要在国外 VPS 跑 Claude / Anthropic SDK**：账号可能被风控，用 DeepSeek 等不限地区的 LLM 最稳
-- **iOS Web Push 有死规矩**：PWA 必须从 Safari "添加到主屏幕"，`Notification.requestPermission()` 必须由用户点击触发，不能在 JS 里自动调
-
 ---
 
 ## Part 1：后端 push-agent
